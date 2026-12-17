@@ -1,0 +1,10 @@
+confluent-kafka
+psycopg2-binary
+pydantic
+pandas
+pyarrow
+boto3
+streamlit
+plotly
+numpy
+psutil

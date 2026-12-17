@@ -1,0 +1,7 @@
+experimento,configuracion,repeticion,throughput_ev_s,latencia_media_ms,latencia_p95_ms,perdida_pct
+Exp1_Ingesta,A_Directo_Postgres,1,18.01,0.02,0.03,0.0
+Exp1_Ingesta,B_Kafka_Desacoplado,1,15.8,2317735.97,2325884.47,83.2
+Exp1_Ingesta,A_Directo_Postgres,2,20.21,0.02,0.04,0.0
+Exp1_Ingesta,B_Kafka_Desacoplado,2,18.29,2441032.54,2449813.1,80.7
+Exp1_Ingesta,A_Directo_Postgres,3,20.11,0.02,0.04,0.0
+Exp1_Ingesta,B_Kafka_Desacoplado,3,16.89,2564954.95,2573847.64,82.35
